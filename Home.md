@@ -21,3 +21,6 @@ Welcome to the forever-tools wiki!
 * 提供几套标准的相对通用的代码生成模板， 并提供改造自己的模板的方式方法
 
 
+
+
+
