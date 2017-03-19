@@ -18,5 +18,6 @@ Welcome to the forever-tools wiki!
 * 充分利用swagger自动生成代码
 * 充分利用freemarker生成其他关键部分
 * 提供独立的模板和可执行命令或者工具， 方便使用
+* 提供几套标准的相对通用的代码生成模板， 并提供改造自己的模板的方式方法
 
 
