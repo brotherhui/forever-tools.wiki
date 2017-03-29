@@ -21,6 +21,32 @@ Welcome to the forever-tools wiki!
 * 提供几套标准的相对通用的代码生成模板， 并提供改造自己的模板的方式方法
 
 
+# 4. 开发方法论
+* 数据库定义规范 数据库的规范,非空，DateTime. createby，数据字典等 - 工具
+* 异常的信息规范,强调数据返回空等
+* 代码的验证规范,非空校验等, ifelse的写法。
+* 代码的包名，目录结构等规范，要定义好
+* FIndbugs采用
+* JavaDoc的管理 alt+shift+j
+* BeanUtils的规范
+* 文件目录的规范 - 矩阵
+* url的规范 - 矩阵
+* 端口的规范  - 矩阵
+* MQgroup和topic规范   - 矩阵
+* 页面和API的关系  - 矩阵
+* API定义规范 - 工具
 
+
+
+
+
+* 开发初期， 代码的严格review.  不能有任何的疏忽。 后期review工作交给可信赖的人
+* 开发阶段， 严禁自己随便定义目录， 随便引入jar包
+* POM不同环境的打包配置， maven的setting文件
+* GIT的管理规范， merge规范， 使用工具规范.
+* 每个API必须开始前审查流程定义， 审查class设计
+* API名称必须规范，必须统一规定
+* 代码框架
+* 版本发布规范， jenkins代码管理规范
 
 
