@@ -21,7 +21,7 @@ Welcome to the forever-tools wiki!
 * 提供几套标准的相对通用的代码生成模板， 并提供改造自己的模板的方式方法
 
 
-# 4. 开发方法论
+# 4. 方法论
 * 数据库定义规范 数据库的规范,非空，DateTime. createby，数据字典等 - 工具
 * 异常的信息规范,强调数据返回空等
 * 代码的验证规范,非空校验等, ifelse的写法。
@@ -35,10 +35,6 @@ Welcome to the forever-tools wiki!
 * MQgroup和topic规范   - 矩阵
 * 页面和API的关系  - 矩阵
 * API定义规范 - 工具
-
-
-
-
 
 * 开发初期， 代码的严格review.  不能有任何的疏忽。 后期review工作交给可信赖的人
 * 开发阶段， 严禁自己随便定义目录， 随便引入jar包
