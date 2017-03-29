@@ -33,7 +33,7 @@ Welcome to the forever-tools wiki!
 * url的规范 - 矩阵
 * 端口的规范  - 矩阵
 * MQgroup和topic规范   - 矩阵
-* 页面和API的关系  - 矩阵
+* 页面和API的关系  - 矩阵 - 课题， 如何保证不缺，不漏API
 * API定义规范 - 工具
 
 * 开发初期， 代码的严格review.  不能有任何的疏忽。 后期review工作交给可信赖的人
