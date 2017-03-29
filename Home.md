@@ -22,7 +22,7 @@ Welcome to the forever-tools wiki!
 
 
 # 4. 方法论
-* 数据库定义规范 数据库的规范,非空，DateTime. createby，数据字典等 - 工具
+* 数据库定义规范 数据库的规范,非空，DateTime. createby，数据字典等， 索引必须建全 - 工具
 * 异常的信息规范,强调数据返回空等
 * 代码的验证规范,非空校验等, ifelse的写法。
 * 代码的包名，目录结构等规范，要定义好
@@ -44,5 +44,8 @@ Welcome to the forever-tools wiki!
 * API名称必须规范，必须统一规定
 * 代码框架
 * 版本发布规范， jenkins代码管理规范
-
+* 工作完成情况检查。 定义究竟怎么算完成， 测试报告
+* 区分关键业务， junit测试
+* 验证索引是否生效 explain
+* 检查数据库执行计划， 是否有锁和慢查询
 
