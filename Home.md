@@ -48,4 +48,4 @@ Welcome to the forever-tools wiki!
 * 区分关键业务， junit测试
 * 验证索引是否生效 explain
 * 检查数据库执行计划， 是否有锁和慢查询
-
+* 解决前端人员mockup数据和跨域调用问题 - 工具
