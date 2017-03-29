@@ -38,7 +38,7 @@ Welcome to the forever-tools wiki!
 
 * 开发初期， 代码的严格review.  不能有任何的疏忽。 后期review工作交给可信赖的人
 * 开发阶段， 严禁自己随便定义目录， 随便引入jar包
-* POM不同环境的打包配置， maven的setting文件
+* POM不同环境的打包配置， maven的setting文件，严禁开发人员随意更改非local的配置文件
 * GIT的管理规范， merge规范， 使用工具规范.
 * 每个API必须开始前审查流程定义， 审查class设计
 * API名称必须规范，必须统一规定
